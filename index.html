@@ -46,5 +46,30 @@
 
     </div>
   </div>
+
+  <script>
+    function updateScale() {
+      const baseW = 1920;
+      const baseH = 1080;
+      const ratio = window.devicePixelRatio || 1;
+
+      let scale = 1;
+
+      // Если системный масштаб больше 100% — уменьшаем
+      if (ratio > 1) {
+        const vw = window.innerWidth * ratio;
+        const vh = window.innerHeight * ratio;
+        const scaleX = vw / baseW;
+        const scaleY = vh / baseH;
+        scale = Math.min(scaleX, scaleY);
+      }
+
+      document.documentElement.style.setProperty('--scale', scale);
+    }
+
+    updateScale();
+    window.addEventListener('resize', updateScale);
+    if (window.visualViewport) visualViewport.addEventListener('resize', updateScale);
+  </script>
 </body>
 </html>
