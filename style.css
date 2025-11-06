@@ -19,8 +19,6 @@ html, body {
   height: 1080px;
   transform-origin: top left;
   transform: scale(var(--scale));
-
-  /* вычисляем реальные отступы */
   top: calc(50% - (1080px * var(--scale) / 2));
   left: calc(50% - (1920px * var(--scale) / 2));
 }
