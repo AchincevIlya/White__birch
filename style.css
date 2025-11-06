@@ -1,0 +1,170 @@
+body {
+  margin: 0;
+  background: #000;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.wrapper {
+  width: 1920px;
+  height: 1080px;
+  zoom: var(--scale);
+  transform-origin: center center;
+}
+
+
+.page {
+  position: relative;
+  width: 1920px;
+  height: 1080px;
+  overflow: visible;
+}
+
+
+/* ===== header ===== */
+.header {
+  position: absolute;
+  top: 165px;
+  left: 355px;
+  width: 1210px;
+  text-align: center;
+}
+
+.header__title {
+  font-weight: 400;
+  opacity: 0.5;
+  font-size: 24px;
+  margin: 0;
+  color: #fff;
+  position: relative;
+  z-index: 2;
+  -webkit-font-smoothing: antialiased;
+  backface-visibility: hidden;
+  transform: translateZ(0);
+}
+
+/* ===== main ===== */
+.poem {
+  position: absolute;
+  top: 259px;
+  left: 48px;
+  width: 1824px;
+}
+
+.poem__line {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  gap: 30px;
+  margin: 0; 
+  line-height: 1; 
+}
+
+.poem__text {
+  font-weight: 400;
+  font-size: 120px;
+  text-transform: uppercase;
+  letter-spacing: -0.04em;
+  text-align: center;
+  line-height: 1;
+  color: #fff;
+  position: relative;
+  z-index: 2;
+  -webkit-font-smoothing: antialiased;
+  backface-visibility: hidden;
+  transform: translateZ(0);
+}
+
+.poem__img {
+  border-radius: 160px;
+  object-fit: cover;
+}
+
+.poem__img--03 {
+  width: 320px;
+  height: 84px;
+}
+
+.poem__img--04 {
+  width: 360px;
+  height: 84px;
+}
+
+.poem__img--07-small {
+  width: 160px;
+  height: 84px;
+}
+
+.poem__img--07-large {
+  width: 360px;
+  height: 84px;
+}
+
+/* ===== footer ===== */
+.footer {
+  position: absolute;
+  top: 835px;
+  left: 355px;
+  width: 1210px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.footer__line {
+  width: 100%;
+  border-top: 2px solid #fff;
+  position: absolute;
+  top: 50%;
+  left: 0;
+  transform: translateY(-50%);
+  z-index: 0;
+}
+
+.footer__btn {
+  position: relative;
+  z-index: 1;
+  background: #fff;
+  color: #000;
+  border: none;
+  font-size: 24px;
+  width: 292px;
+  height: 80px;
+  font-family: "Golos Text", sans-serif;
+  cursor: pointer;
+  clip-path: polygon(10% 0, 90% 0, 100% 50%, 90% 100%, 10% 100%, 0 50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.3s ease;
+}
+
+.footer__btn:hover {
+  background: #ddd;
+}
+
+@media screen and (min-aspect-ratio: 16/9) {
+  :root {
+    --scale: calc(100vh / 1080);
+  }
+}
+
+@media screen and (max-aspect-ratio: 16/9) {
+  :root {
+    --scale: calc(100vw / 1920);
+  }
+}
+
+.poem__text {
+  color: #fff;
+  position: relative;
+  z-index: 2;
+  -webkit-font-smoothing: antialiased;
+  backface-visibility: hidden;
+  transform: translateZ(0);
+  font-family: "Golos Text", sans-serif;
+}
